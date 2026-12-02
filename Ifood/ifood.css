@@ -1,0 +1,27 @@
+:root {--cor-primaria: #d32f2f; --cor-secundaria: #fff; --cor-fundo: #f4f4f4; --cor-texto: #333; --cor-borda: #ddd;}
+
+body {font-family: Arial, sans-serif; background-color: var(--cor-fundo); color: var(--cor-texto); margin: 0; padding: 0;}
+
+header {background-color: var(--cor-primaria); color: var(--cor-secundaria); padding: 20px; text-align: center;}
+
+nav ul {list-style: none; padding: 0; margin: 10px 0 0 0; display: flex; justify-content: center; gap: 15px;}
+
+nav a {color: var(--cor-secundaria); text-decoration: none; font-weight: bold;}
+
+nav a:hover {text-decoration: underline;}
+
+main {max-width: 800px; margin: 20px auto; padding: 0 20px;}
+
+section {background: var(--cor-secundaria); margin-bottom: 20px; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);}
+
+article {margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px solid var(--cor-borda);}
+
+article:last-of-type {border-bottom: none;}
+
+button {background-color: var(--cor-primaria); color: var(--cor-secundaria); border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer; font-size: 14px; margin-top: 10px;}
+
+button:hover {opacity: 0.9;}
+
+#lista-sacola {list-style: none; padding: 0;}
+
+#lista-sacola li {padding: 5px 0; border-bottom: 1px dashed var(--cor-borda);}

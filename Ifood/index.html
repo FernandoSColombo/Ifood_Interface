@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>Forno & Massa</title>
+        <link rel="stylesheet" href="ifood.css"></link>
+        <script src="ifood.js" defer></script>
+    </head>
+
+    <body>
+        <header>
+        <h1>Pizzaria Forno & Massa</h1>
+            <nav>
+                <ul>
+                    <li><a href="#broto">Pizzas Broto</a></li>
+                    <li><a href="#grande">Pizzas Grande</a></li>
+                    <li><a href="#doce">Pizzas Doce</a></li>
+                    <li><a href="#bebidas">Bebidas</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="broto">
+                <h2>Pizzas Broto</h2>
+
+                <article>
+                    <h3>2 sabores</h3>
+                    <p>Preço: R$ 30,00</p>
+                    <input type="checkbox" id="b1" name="sabor-broto" value="Calabresa">
+                    <label for="b1">Calabresa</label><br>
+                    <input type="checkbox" id="b2" name="sabor-broto" value="Mussarela">
+                    <label for="b2">Mussarela</label><br>
+                    <input type="checkbox" id="b3" name="sabor-broto" value="Margherita">
+                    <label for="b3">Margherita</label>
+                </article>
+
+                <article>
+                    <h3>1 sabor</h3>
+                    <p>Preço: R$ 25,00</p>
+                    <input type="checkbox" id="b4" name="sabor-broto" value="Calabresa">
+                    <label for="b4">Calabresa</label><br>
+                    <input type="checkbox" id="b5" name="sabor-broto" value="Mussarela">
+                    <label for="b5">Mussarela</label>
+                </article>
+
+                <button type="button" onclick="adicionarSacola('Pizza Broto', 30)">Adicionar a sacola</button>
+            </section>
+
+            <section id="grande">
+                <h2>Pizzas Grande</h2>
+
+                <article>
+                    <h3>2 sabores</h3>
+                    <p>Preço: R$ 50,00</p>
+                    <input type="checkbox" id="g1" name="sabor-grande" value="Calabresa">
+                    <label for="g1">Calabresa</label><br>
+                    <input type="checkbox" id="g2" name="sabor-grande" value="Mussarela">
+                    <label for="g2">Mussarela</label><br>
+                    <input type="checkbox" id="g3" name="sabor-grande" value="Frango">
+                    <label for="g3">Frango</label>
+                </article>
+
+                <article>
+                    <h3>1 sabor</h3>
+                    <p>Preço: R$ 45,00</p>
+                    <input type="checkbox" id="g4" name="sabor-grande" value="Calabresa">
+                    <label for="g4">Calabresa</label><br>
+                    <input type="checkbox" id="g5" name="sabor-grande" value="Frango">
+                    <label for="g5">Frango</label>
+                </article>
+
+                <button type="button" onclick="adicionarSacola('Pizza Grande', 50)">Adicionar a sacola</button>
+            </section>
+
+            <section id="doce">
+                <h2>Pizzas Doce</h2>
+
+                <article>
+                    <h3>2 sabores</h3>
+                    <p>Preço: R$ 50,00</p>
+                    <input type="checkbox" id="d1" name="sabor-doce" value="Chocolate">
+                    <label for="d1">Chocolate</label><br>
+                    <input type="checkbox" id="d2" name="sabor-doce" value="Morango">
+                    <label for="d2">Morango</label>
+                </article>
+
+                <article>
+                    <h3>1 sabor</h3>
+                    <p>Preço: R$ 45,00</p>
+                    <input type="checkbox" id="d3" name="sabor-doce" value="Chocolate">
+                    <label for="d3">Chocolate</label>
+                </article>
+
+                <button type="button" onclick="adicionarSacola('Pizza Doce', 50)">Adicionar a sacola</button>
+            </section>
+
+            <section id="bebidas">
+                <h2>Bebidas</h2>
+
+                <article>
+                    <h3>Refrigerantes</h3>
+                    <p>Coca-Cola 350ml - R$ 9,90</p>
+                    <button type="button" onclick="adicionarSacola('Refrigerante Coca-Cola', 9.90)">Adicionar</button>
+                </article>
+
+                <article>
+                    <h3>Sucos</h3>
+                    <p>Suco de Laranja - R$ 8,00</p>
+                    <button type="button" onclick="adicionarSacola('Suco de Laranja', 8.00)">Adicionar</button>
+                </article>
+
+                <article>
+                    <h3>Cervejas</h3>
+                    <p>Cerveja 350ml - R$ 10,00</p>
+                    <button type="button" onclick="adicionarSacola('Cerveja', 10.00)">Adicionar</button>
+                </article>
+            </section>
+
+            <section>
+                <h2>Minha sacola</h2>
+                <ul id="lista-sacola">
+                </ul>
+                <p>Total: R$ <span id="valor-total">0.00</span></p>
+            </section>
+        </main>
+    </body>
+</html>
